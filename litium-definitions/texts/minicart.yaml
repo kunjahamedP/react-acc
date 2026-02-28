@@ -1,0 +1,17 @@
+websiteTexts:
+  minicart.button.checkout:
+    en-US: Checkout
+    sv-SE: Kassa
+  minicart.title:
+    en-US: Your cart
+    sv-SE: Din varukorg
+  minicart.total:
+    en-US: Total
+    sv-SE: Totalt
+  minicart.openminicart:
+    en-US: Open mini cart
+    sv-SE: Öppna minivagn
+  minicart.closeminicart:
+    en-US: Close mini cart
+    sv-SE: Stäng minivagn
+ 

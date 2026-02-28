@@ -1,0 +1,49 @@
+websiteTexts:
+  addressform.address:
+    en-US: Address
+    sv-SE: Adress
+  addressform.button.continue:
+    en-US: Continue
+    sv-SE: Fortsätt
+  addressform.city:
+    en-US: City
+    sv-SE: Stad
+  addressform.country:
+    en-US: Country
+    sv-SE: Land
+  addressform.email:
+    en-US: Email
+    sv-SE: Epost
+  addressform.firstname:
+    en-US: First name
+    sv-SE: Förnamn
+  addressform.lastname:
+    en-US: Last name
+    sv-SE: Efternamn
+  addressform.organizationname:
+    en-US: Company name
+    sv-SE: Företagsnamn
+  addressform.phone:
+    en-US: Phone
+    sv-SE: Telefon
+  addressform.zip:
+    en-US: Zip
+    sv-SE: Postnummer
+  addressform.selectaddress:
+    en-US: Select address
+    sv-SE:
+  addressform.shippingaddress:
+    en-US: Shipping address
+    sv-SE:
+  addressform.billingaddress:
+    en-US: Billing address
+    sv-SE:
+  addressform.contactperson:
+    en-US: Contact person
+    sv-SE:
+  addressform.error.initializing.organization.data:
+    en-US: Unable to load addresses
+    sv-SE:
+  addressform.other.address:
+    en-US: Other address
+    sv-SE:

@@ -1,0 +1,45 @@
+/* Theme configuration - Tailwind v4 with proper namespaces */
+/* Reference: https://gist.github.com/philipp-spiess/83101e0d0fce4d70fa080dbf31560894 */
+
+@theme {
+  /* Background colors - specific namespace: --background-color-* → bg-* */
+  --color-primary: white;
+  --color-secondary: black;
+  --color-secondary-2: var(--color-slate-500);
+  --color-secondary-3: var(--color-gray-100);
+  --color-secondary-4: var(--color-slate-300);
+  --color-tertiary: var(--color-gray-400);
+  --color-tertiary-2: var(--color-neutral-600);
+  --color-disabled: var(--color-neutral-300); /* bg/text/border-disabled  */
+
+  /* Text colors - specific namespace: --text-color-* → text-* */
+  --text-color-primary: black;
+  --text-color-secondary: white;
+  --text-color-tertiary: var(--color-neutral-500);
+  --text-color-tertiary-2: var(--color-neutral-600);
+  --text-color-hyperlink: var(--color-indigo-600);
+  --text-color-error: var(--color-red-600);
+
+  /* Border colors - specific namespace: --border-color-* → border-* */
+  --border-color-disabled: #dcdcdc; /* border-disabled */
+
+  /* Semantic colors - generic namespace: --color-* → bg-*, text-*, border-*, --background → bg-* */
+  /* These generate utilities for ALL contexts */
+  --background-color-disabled: #f8f8f8; /* bg-disabled */
+  --color-hover: var(--color-gray-100); /* bg/text/border-hover */
+  --color-hover-1: var(--color-neutral-600); /* bg/text/border-hover-1 */
+
+  /* Font sizes with line heights */
+  --text-h1: 1.875rem;
+  --text-h1--line-height: 2.25rem;
+  --text-h2: 1.25rem;
+  --text-h2--line-height: 1.75rem;
+  --text-h3: 1.125rem;
+  --text-h3--line-height: 1.75rem;
+  --text-h4: 1rem;
+  --text-h4--line-height: 1.5rem;
+  --text-h5: 0.875rem;
+  --text-h5--line-height: 1.25rem;
+  --text-h6: 0.75rem;
+  --text-h6--line-height: 1rem;
+}

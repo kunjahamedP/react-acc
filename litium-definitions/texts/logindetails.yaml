@@ -1,0 +1,43 @@
+websiteTexts:
+  logindetails.newPassword:
+    en-US: New password
+    sv-SE: Nytt lösenord
+  logindetails.currentPassword:
+    en-US: Current password
+    sv-SE: Nuvarande lösenord
+  logindetails.email:
+    en-US: Email
+    sv-SE: Epost
+  logindetails.code:
+    en-US: Code
+    sv-SE: Kod
+  logindetails.nextbuttontext:
+    en-US: Next
+    sv-SE: Nästa
+  logindetails.verifybuttontext:
+    en-US: Verify
+    sv-SE: Bekräfta
+  logindetails.emaildetails.verificationcode.sent:
+    en-US: An email has been sent to your new address for verification. The email address will be updated after you verify it.
+    sv-SE: Ett meddelande har skickats till din nya adress för bekräftelse. Adressen kommer att uppdateras när du har bekräftat den.
+  logindetails.emaildetails.wrongcode:
+    en-US: The entered code is invalid.
+    sv-SE: Den angivna koden är inte giltig.
+  logindetails.emaildetails.success:
+    en-US: Your account has been updated.
+    sv-SE: Dina kontouppgifter har sparats.
+  logindetails.passworddetails.wrongcurrentpassword:
+    en-US: Wrong current password
+    sv-SE: Fel nuvarande lösenord
+  logindetails.passworddetails.wrongpasswordcomplexity:
+    en-US: The password need to be at least 2 characters.
+    sv-SE: Lösenordet behöver vara minst 2 tecken.
+  logindetails.emaildetails.accountexists:
+    en-US: The provided email address is already in use by another user.
+    sv-SE: Den angivna epostadressen används redan av en annan användare.
+  logindetails.button.save:
+    en-US: Save
+    sv-SE: Spara
+  logindetails.button.saved:
+    en-US: Saved
+    sv-SE: Sparad

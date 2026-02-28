@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+
+@custom-variant mobile (@media (max-width: 767px));
+
+/* Import theme configuration */
+@import './theme.css';
+
+/* Import base styles */
+@import './base.css';
+
+@layer components {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p {
+    @apply my-4;
+  }
+  h1 {
+    font-size: var(--text-h1);
+    line-height: var(--text-h1--line-height);
+    @apply font-bold;
+  }
+  h2 {
+    font-size: var(--text-h2);
+    line-height: var(--text-h2--line-height);
+    @apply font-bold;
+  }
+  h3 {
+    font-size: var(--text-h3);
+    line-height: var(--text-h3--line-height);
+  }
+  h4 {
+    font-size: var(--text-h4);
+    line-height: var(--text-h4--line-height);
+  }
+  h5 {
+    font-size: var(--text-h5);
+    line-height: var(--text-h5--line-height);
+  }
+  h6 {
+    font-size: var(--text-h6);
+    line-height: var(--text-h6--line-height);
+  }
+}
+
+@layer utilities {
+  .reactive-button--loading > button,
+  .reactive-button--success > button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    pointer-events: none;
+    cursor: text;
+    gap: 0.5rem;
+  }
+
+  .reactive-button--loading > button::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    @apply bg-secondary;
+  }
+
+  .reactive-button--loading > button::after {
+    content: '';
+    width: 1.25rem;
+    height: 1.25rem;
+    border-radius: 50%;
+    border-right: 0.125rem solid var(--color-white);
+    border-top: 0.125rem solid var(--color-white);
+    border-bottom: 0.125rem solid transparent;
+    border-left: 0.125rem solid transparent;
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    margin: -0.625rem 0 0 -0.625rem;
+    @apply animate-spin;
+  }
+
+  .reactive-button--loading > button.secondary-btn::before {
+    @apply bg-secondary-3;
+  }
+
+  .reactive-button--loading > button.secondary-btn::after {
+    border-right: 0.125rem solid var(--text-color-primary);
+    border-top: 0.125rem solid var(--text-color-primary);
+  }
+
+  .reactive-button--success > button {
+    @apply bg-secondary;
+  }
+
+  .reactive-button--success > button::before {
+    content: '';
+    width: 1.25rem;
+    height: 1rem;
+    background-image: url('/images/check-white.svg');
+    background-repeat: no-repeat;
+    margin-top: 2px;
+  }
+
+  .reactive-button--success > button.secondary-btn {
+    @apply bg-secondary-3;
+  }
+
+  .reactive-button--success > button.secondary-btn::before {
+    background-image: url('/images/check-black.svg');
+  }
+
+  .focus-locked {
+    input,
+    textarea,
+    select,
+    button,
+    a[href],
+    iframe,
+    object,
+    [tabindex] {
+      display: none;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .navigation-side-menu:has(input[name='toggleMobile']:checked) {
+      a[href],
+      button,
+      [tabindex] {
+        visibility: hidden;
+        pointer-events: none;
+      }
+    }
+  }
+
+  @media (min-width: 768px) {
+    .navigation-side-menu:has(input[name='toggleTablet']:checked) {
+      a[href],
+      button,
+      [tabindex] {
+        visibility: hidden;
+        pointer-events: none;
+      }
+    }
+  }
+}
+
+@utility button {
+  @apply bg-secondary hover:bg-hover-1 disabled:border-disabled hover:pointer-coarse:bg-secondary disabled:text-tertiary text-secondary cursor-pointer p-4 disabled:bg-transparent;
+}
+
+@utility secondary-btn {
+  @apply border-secondary-3 bg-secondary-3 hover:bg-tertiary disabled:border-disabled hover:pointer-coarse:bg-tertiary disabled:text-tertiary text-primary disabled:bg-transparent;
+}
+@plugin '@tailwindcss/typography';

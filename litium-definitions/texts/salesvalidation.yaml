@@ -1,0 +1,4 @@
+websiteTexts:
+  sales.validation.giftcard.invalid:
+    en-US: The gift card is invalid. Please remove the gift card from the cart before placing the order.
+    sv-SE: Presentkortet är ogiltigt. Vanligen ta bort presentkortet från varukorgen innan du genomför köpet.
